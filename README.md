@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="#">Website (Soon)</a> •
-  <a href="https://linkedin.com/in/egwuenugift">LinkedIn</a>
+  <a href="https://linkedin.com/in/shohin-alimov">LinkedIn</a>
 </p>
 
 ---
