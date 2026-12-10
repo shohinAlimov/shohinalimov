@@ -7,7 +7,7 @@
 
 ---
 
-I'm a Juniort Python Developer with a passion for building telegram bots, and enhanchin my knowledge in AI/ML engineering.
+I'm a Junior Python Developer with a passion for building telegram bots, and enhanchin my knowledge in AI/ML engineering.
 
 My philosophy is simple: learn and stay consistent. Be excited to study new and never gave up!
 
